@@ -1,7 +1,5 @@
-Welcome to the freecryptoexchange wiki!
+# decentralized exchange:
 
-
-decentralized exchange
 Short description
 A decentralized exchange (DEX) built on [insert blockchain platform], enabling trustless, permissionless, and secure trading of cryptocurrencies. Our DEX utilizes [insert technology, e.g., atomic swaps, liquidity pools] to facilitate peer-to-peer transactions without intermediaries.
 README
